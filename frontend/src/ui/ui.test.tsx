@@ -74,7 +74,7 @@ describe("header", () => {
   it("shows brand, simulated marker, clock, alert badge and connection", () => {
     renderHeader(sampleState());
     const header = screen.getByTestId("site-header");
-    expect(within(header).getByRole("link", { name: "Haus Simulator" })).toHaveAttribute("href", "/");
+    expect(within(header).getByRole("link", { name: "Haus Simulatorr" })).toHaveAttribute("href", "/");
     expect(header.querySelector(".tag-sim")).toHaveTextContent("Simulation");
     expect(header.querySelector(".clock-chip")).toHaveTextContent("Mi 07:42 · 60x");
     const badge = screen.getByTestId("alert-badge");
